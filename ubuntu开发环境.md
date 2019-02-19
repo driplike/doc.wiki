@@ -376,13 +376,21 @@ https://www.xmind.net/download/xmind8/
 
 安装,修改权限
 
-sudo /opt/xmind8/setup.sh
+`sudo /opt/xmind8/setup.sh`
 
-cd /opt/xmind8/XMind_amd64 
+`cd /opt/xmind8/XMind_amd64 `
 
-sudo chmod -R 777 /opt/xmind8/*
+`sudo chmod -R 777 /opt/xmind8/*`
 
 启动
 
 ./XMind
+
+注意以上方式不可用（严重依赖jdk版本），应当采用如下方式
+
+***
+
+[下载 XMind-ZEN](https://www.xmind.cn/zen/)
+
+`sudo dpkg -i XMind-ZEN-for-Linux-64bit.deb`
 
