@@ -364,3 +364,25 @@ FileZilla是用来方便的向你的服务器上传文件的工具，在源里�
 
 `sudo apt install filezilla`
 
+### 18、安装xmind
+
+https://www.xmind.net/download/xmind8/
+
+解压,移动到/opt目录
+
+`sudo unzip xmind-8*.zip -d xmind8`
+
+`sudo mv xmind8 /opt/xmind8`
+
+安装,修改权限
+
+sudo /opt/xmind8/setup.sh
+
+cd /opt/xmind8/XMind_amd64 
+
+sudo chmod -R 777 /opt/xmind8/*
+
+启动
+
+./XMind
+
