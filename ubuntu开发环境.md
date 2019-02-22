@@ -394,3 +394,35 @@ https://www.xmind.net/download/xmind8/
 
 `sudo dpkg -i XMind-ZEN-for-Linux-64bit.deb`
 
+### 19、安装go
+
+Step 1 load
+
+`sudo apt-get update`
+`sudo apt-get -y upgrade`
+
+`cd /tmp`
+`wget https://dl.google.com/go/go1.11.linux-amd64.tar.gz`
+
+`sudo tar -xvf go1.11.linux-amd64.tar.gz`
+`sudo mv go /usr/local`
+
+Step 2 .bashrc
+
+<pre>
+export GOROOT=/usr/local/go
+export GOPATH=$HOME/go
+export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
+</pre>
+
+
+`source ~/.profile`
+
+Step 3— Verify Installation
+
+`go version`
+
+<pre>// go version go1.11 linux/amd64</pre>
+
+
+`go env`
