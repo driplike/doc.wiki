@@ -4,7 +4,9 @@
 https://jingyan.baidu.com/article/7e4409530787212fc0e2ef99.html
 
 ``sudo  apt-get update  ##进行资源的update``
+
 ``sudo  apt-get upgrade ##对软件进行升级``
+
 ``sudo  update-manager -c  -d ##检查最新可以升级的系统版本``
 
 弹出窗口，提示ubuntu18.04现在可以安装，我们直接点击“升级”。
