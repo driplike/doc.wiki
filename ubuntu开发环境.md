@@ -431,3 +431,8 @@ Step 3— Verify Installation
 
 
 `go env`
+
+### 20、安装terminator
+终端分屏
+sudo apt-get install terminator
+
