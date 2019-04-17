@@ -129,7 +129,10 @@ pack 目录用来发布应用的时候打包，会把项目打包成 zip 包，�
 version 命令 这个命令是动态获取 bee、beego 和 Go 的版本，这样一旦用户出现错误，可以通过该命令来查看当前的版本
 
 
-## 5.0 generate 命令
+## 5.0 generate 命令 && dockerize 命令
 
-这个命令是用来自动化的生成代码的，包含了从数据库一键生成 model，还包含了 scaffold 的，通过这个命令，让大家开发代码不再慢
+generate这个命令是用来自动化的生成代码的，包含了从数据库一键生成 model，还包含了 scaffold 的，通过这个命令，让大家开发代码不再慢
+
+dockerize这个命令可以通过生成Dockerfile文件来实现docker化你的应用。
+
 
