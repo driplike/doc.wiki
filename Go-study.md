@@ -1,11 +1,11 @@
 
 ### beego 环境准备
-`$ $GOPATH`
+`mi@mi-OptiPlex-7060:/work/space/go$ $GOPATH`
 bash: /work/space/go: 是一个目录
 
 `mkdir /work/space/go/src`
 
-`/work/space/go/src$ bee new workorder`
+`mi@mi-OptiPlex-7060:/work/space/go/src$ bee new workorder`
 
 <pre>
 2019/04/17 21:47:47 INFO     ▶ 0001 Creating application...
