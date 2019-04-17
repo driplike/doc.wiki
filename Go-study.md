@@ -5,6 +5,10 @@ bash: /work/space/go: 是一个目录
 
 `mkdir /work/space/go/src`
 
+### 2.0 bee new
+
+new 命令是新建一个 Web 项目，我们在命令行下执行 bee new <项目名> 就可以创建一个新的项目。但是注意该命令必须在 $GOPATH/src 下执行。最后会在 $GOPATH/src 相应目录下生成如下目录结构的项目：
+
 `mi@mi-OptiPlex-7060:/work/space/go/src$ bee new workorder`
 
 <pre>
@@ -58,5 +62,28 @@ mi@mi-OptiPlex-7060:/work/space/go/src$ tree -L 10
         └── index.tpl
 
 11 directories, 7 files
+
+</pre>
+
+### 3.0 bee run
+
+我们在开发 Go 项目的时候最大的问题是经常需要自己手动去编译再运行，bee run 命令是监控 beego 的项目，通过 fsnotify监控文件系统。但是注意该命令必须在 $GOPATH/src/appname 下执行。
+
+<pre>
+mi@mi-OptiPlex-7060:/work/space/go/src/workorder$ bee run
+______
+| ___ \
+| |_/ /  ___   ___
+| ___ \ / _ \ / _ \
+| |_/ /|  __/|  __/
+\____/  \___| \___| v1.10.0
+2019/04/17 21:59:45 INFO     ▶ 0001 Using 'workorder' as 'appname'
+2019/04/17 21:59:45 INFO     ▶ 0002 Initializing watcher...
+main.go:5:2: cannot find package "github.com/astaxie/beego" in any of:
+	/usr/local/go/src/github.com/astaxie/beego (from $GOROOT)
+	/work/space/go/src/github.com/astaxie/beego (from $GOPATH)
+2019/04/17 21:59:45 ERROR    ▶ 0003 Failed to build the application: main.go:5:2: cannot find package "github.com/astaxie/beego" in any of:
+	/usr/local/go/src/github.com/astaxie/beego (from $GOROOT)
+	/work/space/go/src/github.com/astaxie/beego (from $GOPATH)
 
 </pre>
