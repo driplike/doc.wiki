@@ -1,5 +1,5 @@
 
-### beego 环境准备
+### 1.0 beego 环境准备
 `mi@mi-OptiPlex-7060:/work/space/go$ $GOPATH`
 bash: /work/space/go: 是一个目录
 
@@ -27,5 +27,36 @@ bash: /work/space/go: 是一个目录
 	create	 /work/space/go/src/workorder/tests/default_test.go
 	create	 /work/space/go/src/workorder/main.go
 2019/04/17 21:47:47 SUCCESS  ▶ 0002 New application successfully created!
+
+</pre>
+
+
+`mi@mi-OptiPlex-7060:/work/space/go/src$ sudo apt  install tree`
+
+`mi@mi-OptiPlex-7060:/work/space/go/src$ tree -L 10`
+
+<pre>
+mi@mi-OptiPlex-7060:/work/space/go/src$ tree -L 10
+.
+└── workorder
+    ├── conf
+    │   └── app.conf
+    ├── controllers
+    │   └── default.go
+    ├── main.go
+    ├── models
+    ├── routers
+    │   └── router.go
+    ├── static
+    │   ├── css
+    │   ├── img
+    │   └── js
+    │       └── reload.min.js
+    ├── tests
+    │   └── default_test.go
+    └── views
+        └── index.tpl
+
+11 directories, 7 files
 
 </pre>
