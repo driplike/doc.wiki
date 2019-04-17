@@ -89,8 +89,35 @@ main.go:5:2: cannot find package "github.com/astaxie/beego" in any of:
 </pre>
 
 解决方法
+
 mi@mi-OptiPlex-7060:/work/space/go/src 下边分别执行
 
 `go get github.com/astaxie/beego`
 
 `go get github.com/beego/bee`
+
+`http://localhost:8080/`
+
+
+<pre>
+mi@mi-OptiPlex-7060:/work/space/go/src/workorder$ bee run
+______
+| ___ \
+| |_/ /  ___   ___
+| ___ \ / _ \ / _ \
+| |_/ /|  __/|  __/
+\____/  \___| \___| v1.10.0
+2019/04/17 22:20:48 INFO     ▶ 0001 Using 'workorder' as 'appname'
+2019/04/17 22:20:48 INFO     ▶ 0002 Initializing watcher...
+workorder/controllers
+workorder/routers
+workorder
+2019/04/17 22:20:49 SUCCESS  ▶ 0003 Built Successfully!
+2019/04/17 22:20:49 INFO     ▶ 0004 Restarting 'workorder'...
+2019/04/17 22:20:49 SUCCESS  ▶ 0005 './workorder' is running...
+2019/04/17 22:20:49.312 [I] [asm_amd64.s:1333]  http server Running on http://:8080
+2019/04/17 22:22:58.249 [D] [server.go:2741]  |            ::1| 200 |     1.2871ms|   match| GET      /     r:/
+2019/04/17 22:22:58.260 [D] [server.go:2741]  |            ::1| 200 |    110.618µs|   match| GET      /static/js/reload.min.js
+
+
+</pre>
