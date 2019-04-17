@@ -96,8 +96,6 @@ mi@mi-OptiPlex-7060:/work/space/go/src 下边分别执行
 
 `go get github.com/beego/bee`
 
-`http://localhost:8080/`
-
 
 <pre>
 mi@mi-OptiPlex-7060:/work/space/go/src/workorder$ bee run
@@ -121,3 +119,6 @@ workorder
 
 
 </pre>
+
+
+`我们打开浏览器就可以看到效果 http://localhost:8080/:`
