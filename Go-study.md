@@ -7,6 +7,7 @@ bash: /work/space/go: 是一个目录
 
 `/work/space/go/src$ bee new workorder`
 
+<pre>
 2019/04/17 21:47:47 INFO     ▶ 0001 Creating application...
 	create	 /work/space/go/src/workorder/
 	create	 /work/space/go/src/workorder/conf/
@@ -26,3 +27,5 @@ bash: /work/space/go: 是一个目录
 	create	 /work/space/go/src/workorder/tests/default_test.go
 	create	 /work/space/go/src/workorder/main.go
 2019/04/17 21:47:47 SUCCESS  ▶ 0002 New application successfully created!
+
+</pre>
