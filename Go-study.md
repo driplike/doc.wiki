@@ -87,3 +87,10 @@ main.go:5:2: cannot find package "github.com/astaxie/beego" in any of:
 	/work/space/go/src/github.com/astaxie/beego (from $GOPATH)
 
 </pre>
+
+解决方法
+mi@mi-OptiPlex-7060:/work/space/go/src 下边分别执行
+
+`go get github.com/astaxie/beego`
+
+`go get github.com/beego/bee`
