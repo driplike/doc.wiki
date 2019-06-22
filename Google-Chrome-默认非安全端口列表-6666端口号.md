@@ -1,5 +1,5 @@
 附上 Google Chrome 默认非安全端口列表，虽然以上方法可以解决问题，但建议尽量避免以下端口，谁想没事找麻烦啊：
-
+<pre>
 1,    // tcpmux
 7,    // echo
 9,    // discard
@@ -64,3 +64,4 @@
 6667, // Standard IRC [Apple addition]
 6668, // Alternate IRC [Apple addition]
 6669, // Alternate IRC [Apple addition]
+</pre>
